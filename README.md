@@ -1,6 +1,5 @@
 # Real-Time Daily and End-of-Month Effective Exchange Rates (EERs)
 
-[![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/10.5281/zenodo.placeholder)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 ## Overview
@@ -54,6 +53,9 @@ This package includes the necessary **R** and **Stata** code required to reprodu
 ---
 
 ## How to Cite
+
+[Dataset v1.0.0](https://github.com/SSEconomics/real-time-daily-eers/releases/tag/v1.0.0) · [Citation](CITATION.cff)
+
 When using this dataset, please cite the paper:
 
 > McCarthy, M., and S. Snudden. (2025). *Forecasts of Period-average Exchange Rates: Insights from Real-time Daily Data*. Reserve Bank of Australia Research Discussion Papers, rdp2025-09.

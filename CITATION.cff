@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: Cite this dataset and McCarthy and Snudden (2025). For daily data, cite the separate Reserve
+  Bank of Australia archive.
+title: 'Real-Time Effective Exchange Rates: Monthly Averages and End-of-Month Vintages'
+type: dataset
+authors:
+- family-names: McCarthy
+  given-names: Martin
+- family-names: Snudden
+  given-names: Stephen
+  affiliation: Wilfrid Laurier University
+  orcid: https://orcid.org/0000-0002-4033-3235
+version: 1.0.0
+date-released: '2026-12-20'
+repository-code: https://github.com/SSEconomics/real-time-daily-eers
+license: CC-BY-4.0
+abstract: Monthly average and end-of-month effective exchange rate vintages for 79 countries through August
+  2022. The archive includes the monthly series and documentation. The Reserve Bank of Australia hosts
+  the daily data and replication code separately.
+keywords:
+- effective exchange rates
+- real-time data
+- temporal aggregation
+- forecasting
+references:
+- type: report
+  title: 'Forecasts of Period-average Exchange Rates: Insights from Real-time Daily Data'
+  year: 2025
+  number: RDP 2025-09
+  institution:
+    name: Reserve Bank of Australia
+  doi: 10.47688/rdp2025-09
+  authors:
+  - family-names: McCarthy
+    given-names: Martin
+  - family-names: Snudden
+    given-names: Stephen
+    affiliation: Wilfrid Laurier University
+    orcid: https://orcid.org/0000-0002-4033-3235

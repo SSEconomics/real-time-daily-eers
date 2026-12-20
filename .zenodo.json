@@ -1,0 +1,23 @@
+{
+  "title": "Real-Time Effective Exchange Rates: Monthly Averages and End-of-Month Vintages",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "McCarthy, Martin"
+    },
+    {
+      "name": "Snudden, Stephen",
+      "affiliation": "Wilfrid Laurier University",
+      "orcid": "0000-0002-4033-3235"
+    }
+  ],
+  "description": "Monthly average and end-of-month effective exchange rate vintages for 79 countries through August 2022. The archive includes the monthly series and documentation. The Reserve Bank of Australia hosts the daily data and replication code separately.",
+  "keywords": [
+    "effective exchange rates",
+    "real-time data",
+    "temporal aggregation",
+    "forecasting"
+  ],
+  "license": "cc-by-4.0",
+  "notes": "Cite this dataset and McCarthy and Snudden (2025). For daily data, cite the separate Reserve Bank of Australia archive."
+}
