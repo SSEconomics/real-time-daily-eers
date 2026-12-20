@@ -11,6 +11,8 @@ authors:
   affiliation: Wilfrid Laurier University
   orcid: https://orcid.org/0000-0002-4033-3235
 version: 1.0.0
+doi: "10.5281/zenodo.25465009"
+commit: "e768f530ee04375f1d105a2fa7080d568126e83d"
 date-released: '2026-12-20'
 repository-code: https://github.com/SSEconomics/real-time-daily-eers
 license: CC-BY-4.0

@@ -1,5 +1,6 @@
 # Real-Time Daily and End-of-Month Effective Exchange Rates (EERs)
 
+[![Zenodo DOI for all versions](https://zenodo.org/badge/DOI/10.5281/zenodo.25465008.svg)](https://doi.org/10.5281/zenodo.25465008)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 ## Overview
@@ -54,7 +55,7 @@ This package includes the necessary **R** and **Stata** code required to reprodu
 
 ## How to Cite
 
-[Dataset v1.0.0](https://github.com/SSEconomics/real-time-daily-eers/releases/tag/v1.0.0) · [Citation](CITATION.cff)
+McCarthy, M. and Snudden, S. (2026). *Real-Time Effective Exchange Rates: Monthly Averages and End-of-Month Vintages* ([v1.0.0](https://github.com/SSEconomics/real-time-daily-eers/releases/tag/v1.0.0)) [Data set]. Zenodo. <https://doi.org/10.5281/zenodo.25465009> · [Citation file](CITATION.cff)
 
 When using this dataset, please cite the paper:
 
